@@ -2,6 +2,8 @@
 
 **Illustrative example, not client work.** All sample excerpts and page names below are fictional. No website has been audited, no changes have been made, and no outcome has been measured.
 
+See the [illustrative batch reconciliation and acceptance worksheet](acceptance-example.md) for a worked example of counts, a finding and buyer checks.
+
 ## What you would receive
 
 For an agreed set of supplied pages or documents: a page-by-page inventory, an editorial findings register, and a decision log for the content owner. The purpose is to identify questions and support decisions before a rewrite or migration—not to determine the truth of the organisation’s claims without authoritative sources.
